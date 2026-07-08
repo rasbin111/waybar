@@ -1,0 +1,91 @@
+/* Reset all default styling */
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "Helvetica", "Arial", sans-serif;
+    font-size: 14px;
+    min-height: 0;
+}
+
+/* The primary bar container (fully transparent so modules float) */
+window#waybar {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+/* Base styles for every pill/module */
+#workspaces,
+#window,
+#clock,
+#network,
+#cpu,
+#memory,
+#pulseaudio,
+#battery,
+#tray {
+    background-color: rgba(30, 30, 46, 0.75); /* Dark, glassmorphic tint */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #cdd6f4;
+    border-radius: 12px;
+    padding: 0px 14px;
+    margin: 6px 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Individual Module Customization */
+
+/* Workspaces active indicator animation */
+#workspaces button {
+    padding: 0 6px;
+    color: #6c7086;
+    transition: all 0.3s ease;
+}
+#workspaces button.active {
+    color: #ca9ee6; /* Beautiful Pastel Purple */
+    font-size: 16px;
+}
+#workspaces button:hover {
+    color: #f4b8e4;
+    background: transparent;
+}
+
+/* Window title text hidden when empty */
+#window {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    font-weight: bold;
+    color: #b4befe;
+}
+
+/* Center Clock Pill */
+#clock {
+    background-color: rgba(202, 158, 230, 0.2); /* Tinted purple background */
+    border: 1px solid rgba(202, 158, 230, 0.4);
+    color: #ca9ee6;
+    font-weight: bold;
+}
+
+/* Dynamic Alert Styles */
+#battery.critical:not(.charging) {
+    background-color: #e78284;
+    color: #303446;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#network.disconnected {
+    background-color: #ea999c;
+    color: #303446;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #e78284;
+    }
+}
+
