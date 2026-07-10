@@ -8,3 +8,10 @@ Ubuntu/Debian:
 ```bash 
 sudo apt install fonts-font-awesome
 ```
+
+## setup 
+```json 
+{
+"output: "DP-1", // monitor name , $ hyperctl monitors
+}
+```
