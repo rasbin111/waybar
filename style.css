@@ -23,7 +23,8 @@ window#waybar {
 #pulseaudio,
 #battery,
 #tray {
-    background-color: rgba(30, 30, 46, 0.75); /* Dark, glassmorphic tint */
+    background-color: rgba(30, 30, 46, 0.75);
+    /* Dark, glassmorphic tint */
     border: 1px solid rgba(255, 255, 255, 0.1);
     color: #cdd6f4;
     border-radius: 12px;
@@ -40,12 +41,16 @@ window#waybar {
     color: #6c7086;
     transition: all 0.3s ease;
 }
+
 #workspaces button.active {
-    color: #ca9ee6; /* Beautiful Pastel Purple */
+    /* color: #ca9ee6; */
+    color: #88ccee;
+    /* Beautiful Pastel Purple */
     font-size: 16px;
 }
+
 #workspaces button:hover {
-    color: #f4b8e4;
+    color: #8fbcbb;
     background: transparent;
 }
 
@@ -60,9 +65,11 @@ window#waybar {
 
 /* Center Clock Pill */
 #clock {
-    background-color: rgba(202, 158, 230, 0.2); /* Tinted purple background */
-    border: 1px solid rgba(202, 158, 230, 0.4);
-    color: #ca9ee6;
+    /* background-color: rgba(202, 158, 230, 0.2); */
+    background-color: #2E3440;
+    /* Tinted purple background */
+    /* border: 1px solid rgba(202, 158, 230, 0.4); */
+    color: #e0e0e0;
     font-weight: bold;
 }
 
@@ -88,4 +95,3 @@ window#waybar {
         color: #e78284;
     }
 }
-
