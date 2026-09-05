@@ -10,7 +10,9 @@
     // Layout positions
     "modules-left": ["hyprland/workspaces", "hyprland/window"],
     "modules-center": ["clock"],
-    "modules-right": ["network", "cpu", "memory", "pulseaudio", "battery", "tray"],
+
+    // "network" can be added but removed now
+    "modules-right": ["cpu", "memory", "pulseaudio", "battery", "tray"],
 
     // Module Configurations
     "hyprland/workspaces": {
